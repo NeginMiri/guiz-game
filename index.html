@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>guiz-game</title>
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body class="h-screen bg-bg-100 sans-serif flex flex-col justify-center items-center">
+  <section class="hidden bg-white w-150 shadoww flex flex-col items-center rounded-[16px] p-[16px] gap-4 pb-[30px]">
+<h1 class="text-text-100 text-[40px] font-bold ">Quiz Time!</h1>
+<p class="text-text-200 text-[17.6px] ">Test your knowledge with these fun question</p>
+<button class="bg-text-100 text-white rounded-[10px] w-[138px] h-[51px] font-bold cursor-pointer hover:bg-bg-200 text-[17.6px] mt-[10px]">Start Quiz</button>
+  </section>
+ <section class="bg-white rounded-[16px] p-[16px] w-150 shadoww flex flex-col  items-center">
+  <div>
+    <h1 class="text-[24px] font-bold text-text-300">What is the capital of France?</h1>
+    </div>
+    <div class="flex gap-90 text-text-200 pt-5">
+      <p>Question
+        <span>1</span>
+        of
+        <span>5</span>
+      </p>
+      <p>
+        Score:
+        <span>0</span>
+      </p>
+    </div>
+ <div class="flex flex-col">
+  <button class="bg-bg-100 w-[536px] h-[57px] border-2 border-border-100 rounded-[10px] text-text-300 text-[17.6px] cursor-pointer text-start mt-[10px] font-semibold">London</button>
+  <button>Berlin</button>
+  <button>Paris</button>
+  <button>Madrid</button>
+ </div>
+ </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

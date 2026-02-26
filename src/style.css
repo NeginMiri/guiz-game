@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{
+    --color-bg-100:#f5efe6;
+    --color-bg-200:#d45b28;
+    --color-text-100:#e86a33;
+    --color-text-200:#666;
+    --color-text-300:#333;
+    --color-border-100:#eadbc8;
+}
+@utility shadoww{
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+}
